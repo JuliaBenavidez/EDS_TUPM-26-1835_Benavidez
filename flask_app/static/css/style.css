@@ -1,0 +1,107 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "1a0953a2",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid decimal literal (2734059867.py, line 4)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[2]\u001b[39m\u001b[32m, line 4\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mfont-size: 16px;\u001b[39m\n                ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid decimal literal\n"
+     ]
+    }
+   ],
+   "source": [
+    "body {\n",
+    "    #F8F8F8; /* Light Gray */\n",
+    "        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n",
+    "        font-size: 16px;\n",
+    "        color: #44443B; /* Dark Gray */\n",
+    "    margin: 0;\n",
+    "    padding: 0;\n",
+    "}\n",
+    "\n",
+    "nav {\n",
+    "    background-color: #44443B; /* Dark Gray */\n",
+    "    color: #EC7A1C; /* Vibrant Orange */\n",
+    "    padding: 10px;\n",
+    "}\n",
+    "\n",
+    "nav a {\n",
+    "    color: #EC7A1C; /* Vibrant Orange */\n",
+    "    text-decoration: none;\n",
+    "    margin-right: 10px;\n",
+    "}\n",
+    "\n",
+    "header {\n",
+    "    padding: 10px;\n",
+    "    background: #9B806E; /* Warm Taupe */\n",
+    "    text-align: center;\n",
+    "    color: #44443B; /* Dark Gray */\n",
+    "}\n",
+    "\n",
+    "header img {\n",
+    "    width: 80px; /* Adjust this value as needed (e.g., 50px, 100px) */\n",
+    "    height: auto; /* Maintain aspect ratio */\n",
+    "    /* You can also use max-width and max-height for responsiveness */\n",
+    "    /* max-width: 100px; */\n",
+    "    /* max-height: 100px; */\n",
+    "}\n",
+    "\n",
+    "/* Example button styled with deep rust orange */\n",
+    "button {\n",
+    "    background-color: #904620; /* Deep Rust Orange */\n",
+    "    color: #E6E4E0; /* Light Gray */\n",
+    "    border: none;\n",
+    "    padding: 8px 16px;\n",
+    "    cursor: pointer;\n",
+    "}\n",
+    "\n",
+    "button:hover {\n",
+    "    background-color: #EC7A1C; /* Vibrant Orange */\n",
+    "}"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": ".venv (3.14.7)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.auth-anim-card,
+form {
+    animation: fadeSlideUp 0.45s ease-out;
+}

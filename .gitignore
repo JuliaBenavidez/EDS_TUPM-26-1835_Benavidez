@@ -1,0 +1,16 @@
+.venv/
+flask_app/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.zip
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+instance/
+flask_app/instance/
+data/
+*.csv
+!flask_app/outputs/tables/cleaned_preview.csv

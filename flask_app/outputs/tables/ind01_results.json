@@ -1,0 +1,49 @@
+{
+  "cleaning_summary": {
+    "filtered_rows": 129599,
+    "duplicates_removed": 0,
+    "missing_dropped": 0,
+    "final_rows": 129599,
+    "silica_outliers_flagged": 0,
+    "silica_iqr_bounds": [
+      -0.9750000000000003,
+      6.105
+    ]
+  },
+  "statistics": {
+    "Ore Pulp Flow": {
+      "count": 129599,
+      "mean": 399.90511062971177,
+      "median": 399.995,
+      "std": 5.914404090135898,
+      "variance": 34.98017574141624,
+      "iqr": 5.498000000000047,
+      "skewness": -0.43022746327149214
+    },
+    "% Silica Concentrate": {
+      "count": 129599,
+      "mean": 2.6354331437742573,
+      "median": 2.46,
+      "std": 1.1346521423860236,
+      "variance": 1.2874354842211935,
+      "iqr": 1.7700000000000002,
+      "skewness": 0.5174644417674062
+    },
+    "% Iron Concentrate": {
+      "count": 129599,
+      "mean": 64.84976311545614,
+      "median": 65.02,
+      "std": 1.1825222789768828,
+      "variance": 1.3983589402766807,
+      "iqr": 1.7199999999999989,
+      "skewness": -0.4021603381889056
+    },
+    "correlation_flow_vs_silica": 0.05767752080506484,
+    "group_comparison": {
+      "early_period_count": 64979,
+      "early_period_mean_silica": 2.3910955847273736,
+      "late_period_count": 64620,
+      "late_period_mean_silica": 2.881128133704735
+    }
+  }
+}
